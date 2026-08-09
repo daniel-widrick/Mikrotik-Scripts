@@ -1,0 +1,9 @@
+# Router credentials
+.env
+
+# Full device exports. These contain the WAN address, serial number, firewall
+# and NAT rules, WireGuard peers, DHCP leases and static DNS. This repo is
+# public - never commit a device export to it.
+export-verbose.rsc
+export*.rsc
+*-export.rsc
